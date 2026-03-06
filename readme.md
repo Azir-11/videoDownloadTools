@@ -22,7 +22,7 @@
 3. 使用下列命令启动下载（可根据需要调整参数）：
 
 ```
-python3 -B download_single_video.py -i video-url.html -o downloads -t 9
+python3 -B index.py -i video-url.html -o downloads -t 9
 ```
 
 ## 命令行参数
