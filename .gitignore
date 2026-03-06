@@ -1,0 +1,8 @@
+# Downloaded videos
+downloads/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
